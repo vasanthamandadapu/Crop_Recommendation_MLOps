@@ -1,0 +1,9 @@
+@"
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+mlruns/
+.pytest_cache/
+"@ | Out-File -Encoding utf8 .gitignore

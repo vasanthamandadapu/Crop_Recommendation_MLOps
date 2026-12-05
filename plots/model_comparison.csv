@@ -1,0 +1,3 @@
+Model,Accuracy,Precision,Recall,F1 Score
+RandomForest,1.0,1.0,1.0,1.0
+DecisionTree,1.0,1.0,1.0,1.0
